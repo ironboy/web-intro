@@ -1,0 +1,26 @@
+body {
+  background-color: rgb(1, 2, 33);
+  margin: 0;
+}
+
+header {
+  background-color: #efdfdf;
+  padding: 10px 20px;
+  margin-bottom: 20px;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+article {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+img {
+  width: 50%;
+}

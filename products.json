@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Chewy bone",
+    "description": "A luxurious bone for your dog to play with.",
+    "priceSEK": 50,
+    "imagePath": "images/chewy-bone.jpg"
+  },
+  {
+    "name": "Cat toy",
+    "description": "A fun rattling insect toy for cats made out of wood.",
+    "priceSEK": 90,
+    "imagePath": "images/cat-toy.jpg"
+  }
+]
