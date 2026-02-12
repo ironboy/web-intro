@@ -10,5 +10,11 @@
     "description": "A fun rattling insect toy for cats made out of wood.",
     "priceSEK": 90,
     "imagePath": "images/cat-toy.jpg"
+  },
+  {
+    "name": "Bird swing",
+    "description": "A naturla and ecological wooden swing (hand-picked in the woods) for parakeets and small birds.",
+    "priceSEK": 65,
+    "imagePath": "images/bird-swing.jpg"
   }
 ]

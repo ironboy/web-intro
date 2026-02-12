@@ -5,6 +5,7 @@ body {
 
 header {
   background-color: #efdfdf;
+  color: rgb(13, 2, 72);
   padding: 10px 20px;
   margin-bottom: 20px;
 }
@@ -12,6 +13,7 @@ header {
 main {
   max-width: 900px;
   margin: 0 auto;
+  padding: 0 20px;
 }
 
 article {
